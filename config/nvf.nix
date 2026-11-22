@@ -184,11 +184,16 @@
           enableFormat = true;
           enableTreesitter = true;
           enableExtraDiagnostics = true;
+          bash.enable = true;
+          json.enable = true;
+          markdown.enable = true;
           nix.enable = true;
           python = {
             enable = true;
             format.type = ["ruff"];
           };
+          toml.enable = true;
+          yaml.enable = true;
         };
 
         visuals = {

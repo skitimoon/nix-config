@@ -52,7 +52,6 @@ in {
     cursor-cli
     delta
     devenv
-    devin-desktop
     (discord.override {withVencord = true;})
     llmAgentPackages.claude-code
     llmAgentPackages.gemini-cli

@@ -58,7 +58,7 @@
       "stats"
       "steam"
       "t3-code"
-      "abue-ammar/tinycast/tinycast"
+      "tinycast"
       "tailscale-app"
       "trae"
       "wacom-tablet"

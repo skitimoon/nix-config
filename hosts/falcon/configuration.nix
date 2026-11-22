@@ -113,12 +113,6 @@
   services = {
     n8n = {
       enable = true;
-      # TODO: drop once nixpkgs fixes the n8n pnpmDeps hash mismatch (2026-11-02)
-      package = pkgs.n8n.overrideAttrs (old: {
-        pnpmDeps = old.pnpmDeps.overrideAttrs {
-          outputHash = "sha256-kSv/8YxvwCFxrSRTqYHP+TAmDgu5OPbcwolHVIqCGDA=";
-        };
-      });
       environment = {
         N8N_LISTEN_ADDRESS = "127.0.0.1";
         WEBHOOK_URL = "https://nnn.my.to/";

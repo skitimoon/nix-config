@@ -192,10 +192,7 @@
         };
 
         visuals = {
-          indent-blankline.enable = true;
           nvim-scrollbar.enable = true;
-          nvim-cursorline.enable = true;
-          fidget-nvim.enable = true;
         };
 
         theme = {
@@ -369,23 +366,9 @@
               autoread = true;
             };
           };
-          snippets.enable = true;
           starter.enable = true;
           statusline.enable = true;
-          surround = {
-            enable = true;
-            setupOpts = {
-              mappings = {
-                add = "ys";
-                delete = "ds";
-                find = "ysf";
-                find_left = "ysF";
-                highlight = "ysh";
-                replace = "cs";
-                update_n_lines = "ysn";
-              };
-            };
-          };
+          surround.enable = true;
           trailspace.enable = true;
         };
 
@@ -395,13 +378,7 @@
         };
 
         ui = {
-          noice.enable = true;
           illuminate.enable = true;
-        };
-
-        assistant.copilot = {
-          enable = true;
-          cmp.enable = true;
         };
       };
     };

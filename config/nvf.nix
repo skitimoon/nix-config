@@ -42,7 +42,6 @@
             desc = "Resize splits if window got resized";
           }
         ];
-        luaConfigPre = "local miniclue = require('mini.clue')";
         searchCase = "smart";
         lazy.plugins = {
           "better-escape.nvim" = {
@@ -348,12 +347,12 @@
                   { mode = 'n', keys = '<Leader>s', desc = '+Search' },
                   { mode = 'n', keys = '<Leader>t', desc = '+Toggle' },
                   { mode = 'n', keys = '<Leader>x', desc = '+Trouble' },
-                  miniclue.gen_clues.builtin_completion(),
-                  miniclue.gen_clues.g(),
-                  miniclue.gen_clues.marks(),
-                  miniclue.gen_clues.registers(),
-                  miniclue.gen_clues.windows(),
-                  miniclue.gen_clues.z(),
+                  require('mini.clue').gen_clues.builtin_completion(),
+                  require('mini.clue').gen_clues.g(),
+                  require('mini.clue').gen_clues.marks(),
+                  require('mini.clue').gen_clues.registers(),
+                  require('mini.clue').gen_clues.windows(),
+                  require('mini.clue').gen_clues.z(),
                 }
               '';
               window.delay = 300;

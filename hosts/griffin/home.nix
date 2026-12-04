@@ -45,8 +45,7 @@ in {
 
   home.packages = with pkgs; [
     aerospace
-    # pinned in flake.nix until ayugram-desktop builds on darwin again
-    inputs.nixpkgs-ayugram.legacyPackages.${pkgs.stdenv.hostPlatform.system}.ayugram-desktop
+    ayugram-desktop
     bun
     code-cursor
     cursor-cli
